@@ -1,8 +1,8 @@
 class Dndmode < Formula
   desc "Keep macOS awake and shield all displays with a black lock overlay"
   homepage "https://github.com/dsbasko/dndmode"
-  url "https://github.com/dsbasko/dndmode/archive/refs/tags/v3.8.0.tar.gz"
-  sha256 "7fce964cb9e8c7ec1b83f2425eac4bbad2bddc018b421a9f41fa2802d8047854"
+  url "https://github.com/dsbasko/dndmode/archive/refs/tags/v3.9.0.tar.gz"
+  sha256 "64627b50ecb65a404b4dd62c23bed576042d16f17fd108ea541afcb9ade98bdd"
   license "MIT"
   head "https://github.com/dsbasko/dndmode.git", branch: "main"
 
